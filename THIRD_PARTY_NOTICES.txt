@@ -1,0 +1,97 @@
+MyRemotePro — Third-Party Software Notices
+============================================
+Baseline version: v0.1.9 (Generated: 2026-12-23)
+
+This product includes or links against the following third-party open-source
+software packages. All third-party trademarks and copyrights belong to their
+respective owners.
+
+For full license audit details, see docs/LICENSE_AUDIT.md.
+
+------------------------------------------------------------------------------
+1. MPL-2.0 Libraries (Rust — Unmodified)
+------------------------------------------------------------------------------
+The following libraries are distributed in unmodified binary form under the
+Mozilla Public License Version 2.0 (https://mozilla.org/MPL/2.0/).
+Corresponding source code for each exact version is publicly available from
+crates.io at the URLs listed below:
+
+- cssparser 0.38.0
+  Source: https://crates.io/crates/cssparser/0.38.0
+- cssparser-macros 0.7.1
+  Source: https://crates.io/crates/cssparser-macros/0.7.1
+- dtoa-short 0.3.5
+  Source: https://crates.io/crates/dtoa-short/0.3.5
+- option-ext 0.2.0
+  Source: https://crates.io/crates/option-ext/0.2.0
+- selectors 0.41.0
+  Source: https://crates.io/crates/selectors/0.41.0
+- serialport 4.10.1
+  Source: https://crates.io/crates/serialport/4.10.1
+
+------------------------------------------------------------------------------
+2. Dual-Licensed Rust Libraries — Elected License
+------------------------------------------------------------------------------
+Where upstream crates offer multiple license options, MyRemotePro elects and
+complies with the MIT License:
+
+- r-efi 5.3.0 (MIT OR Apache-2.0 OR LGPL-2.1-or-later) -> Elected: MIT
+  Source: https://crates.io/crates/r-efi/5.3.0
+- r-efi 6.0.0 (MIT OR Apache-2.0 OR LGPL-2.1-or-later) -> Elected: MIT
+  Source: https://crates.io/crates/r-efi/6.0.0
+- unescaper 0.1.10 (MIT OR GPL-3.0-only) -> Elected: MIT
+  Source: https://crates.io/crates/unescaper/0.1.10
+
+------------------------------------------------------------------------------
+3. Runtime Frontend Packages (npm)
+------------------------------------------------------------------------------
+- @tauri-apps/api 2.13.0 — Apache-2.0 OR MIT
+- @xterm/addon-fit 0.10.0 — MIT
+- @xterm/addon-search 0.16.0 — MIT
+- @xterm/xterm 5.5.0 — MIT
+- dockview 4.13.1 — MIT
+- dockview-core 4.13.1 — MIT
+- lucide-react 0.544.0 — ISC
+- react 19.3.1 — MIT
+- react-dom 19.3.1 — MIT
+- scheduler 0.28.0 — MIT
+
+------------------------------------------------------------------------------
+4. Direct Rust Dependencies (Major Components)
+------------------------------------------------------------------------------
+- aes 0.8 / aes-gcm 0.10 — MIT OR Apache-2.0
+- argon2 0.5 — MIT OR Apache-2.0
+- async-trait 0.1 — MIT OR Apache-2.0
+- base64 0.22 — MIT OR Apache-2.0
+- cbc 0.1 — MIT OR Apache-2.0
+- chrono 0.4 — MIT OR Apache-2.0
+- md-5 0.10 / pbkdf2 0.12 / sha1 0.10 / sha2 0.10 — MIT OR Apache-2.0
+- portable-pty 0.8 — MIT
+- quick-xml 0.37 — MIT
+- rand 0.8 — MIT OR Apache-2.0
+- regex 1 — MIT OR Apache-2.0
+- rfd 0.15 — MIT
+- russh 0.54 — Apache-2.0
+- russh-sftp 2.4 — Apache-2.0
+- serde 1 / serde_json 1 — MIT OR Apache-2.0
+- socket2 0.6 — MIT OR Apache-2.0
+- tauri 2 — Apache-2.0 OR MIT
+- thiserror 1 — MIT OR Apache-2.0
+- tokio 1 — MIT
+- uuid 1 — Apache-2.0 OR MIT
+- zeroize 1 — Apache-2.0 OR MIT
+
+(Plus transitive Rust dependencies licensed under MIT, Apache-2.0, BSD-2/3-Clause,
+ISC, Zlib, Unicode-3.0, 0BSD, Unlicense, and CC0-1.0. Full machine-readable
+metadata can be regenerated via `cargo metadata --format-version 1`.)
+
+------------------------------------------------------------------------------
+5. Standard License Text References
+------------------------------------------------------------------------------
+- MIT License: https://opensource.org/licenses/MIT
+- Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0
+- ISC License: https://opensource.org/licenses/ISC
+- Mozilla Public License 2.0: https://mozilla.org/MPL/2.0/
+- BSD 2-Clause: https://opensource.org/licenses/BSD-2-Clause
+- BSD 3-Clause: https://opensource.org/licenses/BSD-3-Clause
+- zlib License: https://opensource.org/licenses/Zlib
