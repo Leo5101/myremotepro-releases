@@ -18,7 +18,8 @@ Official download hub, changelogs, security verification info, and issue tracker
 ## Verify Integrity
 - **SHA-256 (`MyRemotePro-Portable-v0.1.10-win-x64.zip`)**: `992eeab869b2cda2e36a7cd6f3431b1e19d72a1ee3d6db39f00c43a1f480e607`
 - **SHA-256 (`MyRemotePro.exe`)**: `43d762aad2884ae6b7171e65044e668a92242b35eb0b195320d931ee5105b23b` (also in `SHA256SUMS.txt`)
-- **VirusTotal Scan**: `<paste-virustotal-url-here>`
+- **VirusTotal Scan (`MyRemotePro.exe`)**: https://www.virustotal.com/gui/file/43d762aad2884ae6b7171e65044e668a92242b35eb0b195320d931ee5105b23b
+- **VirusTotal Scan (`MyRemotePro-Portable-v0.1.10-win-x64.zip`)**: https://www.virustotal.com/gui/file/992eeab869b2cda2e36a7cd6f3431b1e19d72a1ee3d6db39f00c43a1f480e607
 
 ## Verify Zero Outbound Traffic
 Block `MyRemotePro.exe` from reaching public IPs in Windows Firewall — see `SECURITY_WHITEPAPER.md` for copy-paste PowerShell rules.
